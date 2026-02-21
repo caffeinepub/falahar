@@ -1,0 +1,22 @@
+{
+  "backend/main.mo": "Empty Motoko actor serving as the backend entry point with no implemented functionality.",
+  "feature_evidence.json": "Feature evidence report documenting three removal tasks: removing the 'Nutrient Dense' value card from AboutSection, removing the 'Call to Order' button from Footer, and removing hours information from Footer.",
+  "frontend-file-summaries.txt": "JSON-formatted summaries of all frontend source files describing components, styling, and configuration for the Falahar landing page application.",
+  "frontend/index.css": "Tailwind CSS configuration with custom CSS variables defining color schemes (OKLCH format) for light and dark themes, including fresh green and wood tones.",
+  "frontend/index.html": "HTML entry point for the Falahar React application with root div and module script reference.",
+  "frontend/src/App.tsx": "Main React application component composing HeroSection, MenuHighlights, AboutSection, LocationSection, and Footer components in a full-page layout.",
+  "frontend/src/components/AboutSection.tsx": "About section component displaying the Falahar Promise with two value cards ('No Added Sugar' and 'Freshly Sourced') in a responsive grid with icons and descriptions.",
+  "frontend/src/components/CategoryCard.tsx": "Reusable card component for displaying menu categories with image, title, description, and hover effects including border color transitions and image scaling.",
+  "frontend/src/components/Footer.tsx": "Footer component with brand information, quick links, social media icons (Facebook, Instagram, Twitter), and Caffeine.ai attribution without a call-to-action button.",
+  "frontend/src/components/HeroSection.tsx": "Hero section featuring main headline, subheadline, two CTA buttons ('Visit Us Today' and 'View Menu'), hero image, and a floating 'Fresh Daily' badge.",
+  "frontend/src/components/LocationSection.tsx": "Location section with embedded Google Maps iframe, store address card, opening hours card (Mon-Sat 8AM-9PM, Sun 8AM-8PM), and contact information in a two-column layout.",
+  "frontend/src/components/MenuHighlights.tsx": "Displays a grid of five menu category cards (sugarcane juice, fruit juices, sprout dishes, oats, steamed vegetables) with images, titles, and descriptions using the CategoryCard component.",
+  "frontend/src/components/WhatsAppButton.tsx": "Empty file intended for WhatsApp integration button component.",
+  "frontend/src/hooks/useActor.ts": "React Query hook that creates and manages an authenticated or anonymous actor for backend communication, invalidating dependent queries when the actor changes based on Internet Identity authentication state.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Provides React context and hooks for Internet Identity authentication, managing login/logout state, identity persistence, and AuthClient configuration with delegation validation.",
+  "frontend/src/hooks/useQueries.ts": "Placeholder file for React Query hooks that interact with the backend; currently empty with example structure commented out.",
+  "frontend/src/index.css": "Tailwind CSS configuration with custom CSS variables defining a fresh green and wood-toned color palette for light/dark modes, including sidebar, chart, and UI component color tokens.",
+  "frontend/src/main.tsx": "Application entry point that sets up React Query and Internet Identity providers, then renders the App component into the root DOM element.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending the theme with custom colors (fresh-green, wood tones, sidebar, chart), border radius variables, custom animations, and typography/container query plugins.",
+  "project_state.json": "Project metadata defining Falahar landing page features including hero section, menu highlights, about section, location map, WhatsApp integration, and footer with green/white design theme."
+}

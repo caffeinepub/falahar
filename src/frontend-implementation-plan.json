@@ -1,0 +1,55 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Remove selected elements from landing page",
+  "requirements": [
+    {
+      "id": "REQ-9",
+      "summary": "Remove the 'Nutrient Dense' value card from AboutSection component",
+      "acceptanceCriteria": [
+        "The AboutSection component displays only two value cards instead of three",
+        "The 'Nutrient Dense' card with Sparkles icon is removed from the grid",
+        "The remaining cards ('No Added Sugar' and 'Freshly Sourced') maintain proper spacing and layout"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/AboutSection.tsx",
+          "operation": "modify",
+          "description": "Remove the third value card ('Nutrient Dense') from the values array. Keep only the 'No Added Sugar' and 'Freshly Sourced' cards. Ensure the grid layout adjusts properly for two cards instead of three."
+        }
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "summary": "Remove the 'Call to Order' button from Footer component",
+      "acceptanceCriteria": [
+        "The 'Call to Order' button is removed from the footer contact section",
+        "The footer layout adjusts gracefully without the button",
+        "Other footer elements (address, hours, phone) remain intact"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Footer.tsx",
+          "operation": "modify",
+          "description": "Remove the 'Call to Order' button element from the footer contact section. Ensure the footer layout maintains proper spacing and alignment without the button, while preserving all other footer content including address, hours, phone number, quick links, and social media icons."
+        }
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "summary": "Remove hours information paragraph from Footer component",
+      "acceptanceCriteria": [
+        "The hours paragraph is removed from the footer contact information",
+        "The address and phone number remain visible in the footer",
+        "The footer layout maintains proper spacing without the hours information"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Footer.tsx",
+          "operation": "modify",
+          "description": "Remove the hours paragraph ('Mon-Sat: 7 AM - 10 PM, Sun: 8 AM - 9 PM') from the footer contact information section. Preserve the address and phone number elements, ensuring the footer maintains proper spacing and layout without the hours information."
+        }
+      ]
+    }
+  ]
+}

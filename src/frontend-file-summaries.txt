@@ -1,0 +1,13 @@
+{
+  "frontend/src/App.tsx": "Main application component that composes all landing page sections including hero, menu, about, location, and footer without the WhatsApp button.",
+  "frontend/src/components/HeroSection.tsx": "Hero section component featuring the main headline, sub-headline, CTA buttons, and hero image with fresh green accents and minimalist design.",
+  "frontend/src/components/MenuHighlights.tsx": "Menu highlights section displaying a responsive grid of five product category cards with images and descriptions.",
+  "frontend/src/components/CategoryCard.tsx": "Reusable category card component with hover effects, rounded corners, and light wood borders for displaying menu items.",
+  "frontend/src/components/AboutSection.tsx": "About section showcasing the Falahar Promise with two icon-based value propositions (No Added Sugar and Freshly Sourced) and brand messaging in a responsive grid layout.",
+  "frontend/src/components/LocationSection.tsx": "Location section with embedded Google Maps, store address, opening hours, and contact information cards.",
+  "frontend/src/components/WhatsAppButton.tsx": "Fixed floating WhatsApp button for customer pre-orders with green branding and smooth animations.",
+  "frontend/src/components/Footer.tsx": "Footer component with brand info, quick links, social media icons, and Caffeine.ai attribution without the call-to-action button.",
+  "frontend/src/index.css": "Global styles defining the Fresh Leaf Green, Crisp White, and Light Wood color system using OKLCH with custom utility classes.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending the theme with custom fresh green and wood colors, rounded corners, Inter font family, and enhanced shadows.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder file for future React Query hooks to interact with backend methods."
+}

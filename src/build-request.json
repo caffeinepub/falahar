@@ -1,0 +1,74 @@
+{
+  "kind": "build_request",
+  "title": "Remove selected elements from landing page",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-9",
+      "text": "Remove the third value card ('Nutrient Dense') from the AboutSection component located at XPath /html[1]/body[1]/div[1]/div[1]/section[4]/div[1]/div[2]/div[2]/div[3]/div[1]",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-latest"
+        ],
+        "quotes": [
+          "I want to delete some things from the website"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The AboutSection component displays only two value cards instead of three",
+        "The 'Nutrient Dense' card with Sparkles icon is removed from the grid",
+        "The remaining cards ('No Added Sugar' and 'Freshly Sourced') maintain proper spacing and layout"
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "text": "Remove the 'Call to Order' button from the Footer component located at XPath /html[1]/body[1]/div[1]/div[1]/footer[1]/div[1]/div[1]/div[3]/button[1]",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-latest"
+        ],
+        "quotes": [
+          "I want to delete some things from the website"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The 'Call to Order' button is removed from the footer contact section",
+        "The footer layout adjusts gracefully without the button",
+        "Other footer elements (address, hours, phone) remain intact"
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "text": "Remove the hours information paragraph ('Mon-Sat: 7 AM - 10 PM, Sun: 8 AM - 9 PM') from the Footer component located at XPath /html[1]/body[1]/div[1]/div[1]/footer[1]/div[1]/div[2]/div[1]/p[2]",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-latest"
+        ],
+        "quotes": [
+          "I want to delete some things from the website"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The hours paragraph is removed from the footer contact information",
+        "The address and phone number remain visible in the footer",
+        "The footer layout maintains proper spacing without the hours information"
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify any other sections or components beyond the three selected elements",
+    "Maintain the existing design system and styling for remaining elements"
+  ],
+  "nonGoals": [
+    "Redesigning the footer or about section layout",
+    "Adding new content to replace the removed elements",
+    "Modifying backend functionality"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

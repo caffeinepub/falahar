@@ -1,0 +1,138 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 7,
+  "summary": "Landing page website for Falahar, a healthy food store in Ahmedabad offering sugarcane juice, fruit juices, milkshakes, fruit dishes, sprout dishes, boiled vegetable dishes, and healthy oats",
+  "architectural_notes": [
+    "Green and white color palette with leaf green, white background, and light wood textures",
+    "Minimalist, airy design with modern sans-serif typography",
+    "Responsive landing page design"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-create-a-hero-section-with-headline-falahar-your-daily-dose-of-freshness-and-sub-headline-deliciously-healthy-sprout-dishes-cold-pressed-juices-and-nutritious-boiled-veg-bowls-include-space-for-a-high-quality-hero-image-of-fresh-fruit-platter-and-sugarcane-juice",
+      "title": "Create a hero section with headline 'Falahar: Your Daily Dose of Freshness' and sub-headline 'Deliciously healthy sprout dishes, cold-pressed juices, and nutritious boiled veg bowls'. Include space for a high-quality hero image of fresh fruit platter and sugarcane juice.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-menu-highlights-section-with-a-visual-grid-displaying-five-product-categories-1-pure-sugarcane-juice-2-seasonal-fruit-juices-milkshakes-3-protein-packed-sprout-dishes-4-healthy-oats-5-steamed-vegetable-bowls-each-category-should-have-a-card-with-an-image-placeholder-title-and-brief-description",
+      "title": "Create a menu highlights section with a visual grid displaying five product categories: 1. Pure Sugarcane Juice, 2. Seasonal Fruit Juices & Milkshakes, 3. Protein-Packed Sprout Dishes, 4. Healthy Oats, 5. Steamed Vegetable Bowls. Each category should have a card with an image placeholder, title, and brief description.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-about-us-section-with-the-heading-the-falahar-promise-that-explains-the-brand-is-dedicated-to-healthy-habits-for-a-happy-life-and-focuses-on-100-natural-ingredients-with-no-hidden-additives-include-visual-icons-representing-no-added-sugar-freshly-sourced-and-nutrient-dense",
+      "title": "Create an About Us section with the heading 'The Falahar Promise' that explains the brand is dedicated to 'Healthy Habits for a Happy Life' and focuses on 100% natural ingredients with no hidden additives. Include visual icons representing 'No Added Sugar', 'Freshly Sourced', and 'Nutrient Dense'.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-visit-us-location-section-with-a-find-us-heading-that-displays-the-store-address-shop-no-16-sagar-sangeet-complex-1-opposite-hdfc-bank-sola-branch-near-sola-village-sola-science-city-ahmedabad-380061-include-an-embedded-google-maps-iframe-showing-this-location",
+      "title": "Create a 'Visit Us' location section with a 'Find Us' heading that displays the store address: 'Shop no. 16, Sagar Sangeet Complex 1, Opposite HDFC Bank Sola Branch, Near Sola Village, Sola, Science City, Ahmedabad 380061'. Include an embedded Google Maps iframe showing this location.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-whatsapp-integration-button-labeled-chat-on-whatsapp-that-allows-customers-to-pre-order-products-the-button-should-be-prominently-placed-and-open-whatsapp-with-a-pre-filled-message-when-clicked",
+      "title": "Add a WhatsApp integration button labeled 'Chat on WhatsApp' that allows customers to pre-order products. The button should be prominently placed and open WhatsApp with a pre-filled message when clicked.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-footer-section-with-a-call-to-order-button-and-placeholder-icons-for-social-media-links-facebook-instagram-twitter-the-footer-should-use-the-defined-color-scheme-and-maintain-the-minimalist-design-aesthetic",
+      "title": "Create a footer section with a 'Call to Order' button and placeholder icons for social media links (Facebook, Instagram, Twitter). The footer should use the defined color scheme and maintain the minimalist design aesthetic.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-consistent-design-system-using-fresh-leaf-green-as-the-primary-accent-color-crisp-white-as-the-background-and-light-wood-textures-for-buttons-and-borders-use-sans-serif-typography-throughout-ensure-plenty-of-white-space-rounded-buttons-and-a-minimalist-airy-aesthetic",
+      "title": "Apply a consistent design system using Fresh Leaf Green as the primary accent color, Crisp White as the background, and Light Wood textures for buttons and borders. Use sans-serif typography throughout. Ensure plenty of white space, rounded buttons, and a minimalist, airy aesthetic.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-remove-the-whatsapp-integration-button-component-from-the-landing-page-delete-the-whatsappbutton-component-and-remove-its-import-and-usage-from-the-main-app-component",
+      "title": "Remove the WhatsApp integration button component from the landing page. Delete the WhatsAppButton component and remove its import and usage from the main App component.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-remove-the-third-value-card-nutrient-dense-from-the-aboutsection-component-located-at-xpath-html-1-body-1-div-1-div-1-section-4-div-1-div-2-div-2-div-3-div-1",
+      "title": "Remove the third value card ('Nutrient Dense') from the AboutSection component located at XPath /html[1]/body[1]/div[1]/div[1]/section[4]/div[1]/div[2]/div[2]/div[3]/div[1]",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-remove-the-call-to-order-button-from-the-footer-component-located-at-xpath-html-1-body-1-div-1-div-1-footer-1-div-1-div-1-div-3-button-1",
+      "title": "Remove the 'Call to Order' button from the Footer component located at XPath /html[1]/body[1]/div[1]/div[1]/footer[1]/div[1]/div[1]/div[3]/button[1]",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-remove-the-hours-information-paragraph-mon-sat-7-am-10-pm-sun-8-am-9-pm-from-the-footer-component-located-at-xpath-html-1-body-1-div-1-div-1-footer-1-div-1-div-2-div-1-p-2",
+      "title": "Remove the hours information paragraph ('Mon-Sat: 7 AM - 10 PM, Sun: 8 AM - 9 PM') from the Footer component located at XPath /html[1]/body[1]/div[1]/div[1]/footer[1]/div[1]/div[2]/div[1]/p[2]",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Hero section with fresh food imagery and headline",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Menu highlights grid with product categories",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "About Us section with brand promise and healthy food values",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Visit Us section with store location and Google Maps embed",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Footer with call to action and social media links",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Falahar",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

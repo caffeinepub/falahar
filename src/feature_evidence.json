@@ -1,0 +1,59 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-remove-the-third-value-card-nutrient-dense-from-the-aboutsection-component-located-at-xpath-html-1-body-1-div-1-div-1-section-4-div-1-div-2-div-2-div-3-div-1",
+      "featureTitle": "Remove the third value card ('Nutrient Dense') from the AboutSection component located at XPath /html[1]/body[1]/div[1]/div[1]/section[4]/div[1]/div[2]/div[2]/div[3]/div[1]",
+      "files": [
+        "frontend/src/components/AboutSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-9"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-remove-the-call-to-order-button-from-the-footer-component-located-at-xpath-html-1-body-1-div-1-div-1-footer-1-div-1-div-1-div-3-button-1",
+      "featureTitle": "Remove the 'Call to Order' button from the Footer component located at XPath /html[1]/body[1]/div[1]/div[1]/footer[1]/div[1]/div[1]/div[3]/button[1]",
+      "files": [
+        "frontend/src/components/Footer.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-10"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-remove-the-hours-information-paragraph-mon-sat-7-am-10-pm-sun-8-am-9-pm-from-the-footer-component-located-at-xpath-html-1-body-1-div-1-div-1-footer-1-div-1-div-2-div-1-p-2",
+      "featureTitle": "Remove the hours information paragraph ('Mon-Sat: 7 AM - 10 PM, Sun: 8 AM - 9 PM') from the Footer component located at XPath /html[1]/body[1]/div[1]/div[1]/footer[1]/div[1]/div[2]/div[1]/p[2]",
+      "files": [
+        "frontend/src/components/Footer.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-11"
+      ],
+      "confidence": "high"
+    }
+  ]
+}
